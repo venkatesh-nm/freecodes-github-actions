@@ -1,0 +1,3 @@
+FreeCodes In Telugu - GitHub Actions Session 06
+Topics: Docker, Amazon ECR, GitHub OIDC, Amazon ECS Fargate.
+Start with README.md at the repository root.
